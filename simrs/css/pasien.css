@@ -1,0 +1,159 @@
+/* ===== DATA PASIEN SIMRS ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #FAF5F5;
+    color: #3B2630;
+    padding: 35px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    color: #800F2F;
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #806D75;
+    margin-bottom: 30px;
+}
+
+.form-card,
+.table-card {
+    background: #FFFFFF;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(91, 16, 40, 0.07);
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #5B1028;
+    margin-bottom: 22px;
+    font-size: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #E5D5DB;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    font-family: inherit;
+    background: #FFFCFC;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #C2184B;
+    box-shadow: 0 0 0 3px rgba(194, 24, 75, 0.10);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 85px;
+}
+
+.btn-simpan {
+    margin-top: 22px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #800F2F;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-simpan:hover {
+    background: #A7193F;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    background: #800F2F;
+    color: white;
+    padding: 14px;
+    text-align: left;
+    font-size: 14px;
+}
+
+table td {
+    padding: 13px;
+    border-bottom: 1px solid #F0E3E8;
+    font-size: 14px;
+}
+
+table tr:hover td {
+    background: #FFF6F8;
+}
+
+.btn-hapus {
+    color: #C2184B;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-hapus:hover {
+    color: #800F2F;
+}
+
+.btn-kembali {
+    display: inline-block;
+    color: #800F2F;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .table-card {
+        overflow-x: auto;
+    }
+}
